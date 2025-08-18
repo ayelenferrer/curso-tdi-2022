@@ -20,9 +20,3 @@ Repositorio con **proyectos y prácticas del curso de Programador Web PHP y MySQ
 - **Servidor local:** Laragon  
 
 ---
-
-## 🚀 Configuración / Setup
-
-1. Clonar el repositorio:  
-   ```bash
-   git clone <url-del-repo>
