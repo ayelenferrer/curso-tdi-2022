@@ -4,7 +4,7 @@ Repositorio con **proyectos y prácticas del curso de Programador Web PHP y MySQ
 
 ---
 
-## 🎯 Descripción
+## 📌 Descripción
 
 Este repositorio incluye todo el material práctico del curso, desde **ejercicios básicos hasta proyectos finales**, permitiendo repasar conceptos de **PHP, MySQL, HTML, CSS y JavaScript** aplicados en entornos web reales.  
 
