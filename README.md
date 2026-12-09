@@ -1,29 +1,29 @@
-# 📚 Taller de Informática – PHP y MySQL
+<h1 align="center">Curso de PHP y MySQL</h1>
 
-Repositorio con **proyectos y prácticas del curso de Programador Web PHP y MySQL** en Taller de Informática. Contiene ejercicios realizados a lo largo del curso y los proyectos finales del Taller.
+<p align="center">
+  Ejercicios y proyectos del curso de Programador Web en Taller de Informática (2022).
+</p>
 
----
+## Proyectos
 
-## 📌 Descripción
+**Tienda online** · `proyecto_final_2022-copia`
+- Catálogo de productos y carrito de compras
+- Registro e inicio de sesión
+- Panel de administración de productos, categorías, usuarios y pedidos
 
-Este repositorio incluye todo el material práctico del curso, desde **ejercicios básicos hasta proyectos finales**, permitiendo repasar conceptos de **PHP, MySQL, HTML, CSS y JavaScript** aplicados en entornos web reales.  
+**Gestión de envíos** · `proyectofinal2`
+- Administración de clientes, empleados y envíos
+- Rastreo de envíos
 
----
+## Otras carpetas
 
-## 📂 Contenido
+- `proyecto_final_2022`: primera maqueta de la tienda
+- `html5`, `ejercicio` y `Test`: prácticas iniciales
 
-- **Ejercicios y prácticas:** carpetas con ejercicios realizados durante el curso para reforzar conceptos de programación web y bases de datos.  
-- **Proyecto Final 2022:** proyecto final del Taller de Informática, integrando PHP, MySQL y Materialize.  
-- **Proyecto Final 2:** segundo proyecto final del Taller.
+## Tecnologías
 
----
+<kbd>PHP</kbd> <kbd>MySQL</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Materialize</kbd>
 
-## ⚙️ Tecnologías utilizadas
+## Sobre el repositorio
 
-- **Lenguajes:** PHP, SQL, HTML, CSS, JavaScript  
-- **Framework / Librerías:** Materialize  
-- **Bases de datos:** MySQL (administración con DBeaver)  
-- **Servidor local:** Laragon  
-
----
-
+Material de aprendizaje, conservado como se desarrolló durante el curso. Los proyectos requieren un servidor local con PHP y MySQL.
